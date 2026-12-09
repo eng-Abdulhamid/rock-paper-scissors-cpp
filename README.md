@@ -1,4 +1,4 @@
-# Rock Paper Scissors – C++
+# Rock Paper Scissors [C++]
 
 A console Rock Paper Scissors game developed in C++.
 
